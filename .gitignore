@@ -1,0 +1,7 @@
+data/
+!data/
+data/*
+!data/instacart_merged.csv
+!data/rules_apriori.csv
+!data/rules_fp_growth.csv
+.venv
